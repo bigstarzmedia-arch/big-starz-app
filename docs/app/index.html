@@ -136,18 +136,18 @@ footer{padding:20px 16px;color:var(--muted)}
 <a class="shopbtn" href="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/?utm_source=bigstarz&utm_medium=profile&utm_campaign=merch_drop&ref=profile&invite=FOUNDING10" target="_blank" rel="noopener">🛍 Shop Big Starz Apparel</a> <button onclick="openStudio()">Character Studio</button> <button class="secondary" onclick="toast('KYC required before cash-out')">Request cash-out</button></article></div>
 <h2 style="margin-top:30px">Choose your tier</h2><div class="grid">
 <article class="card plan"><h3>Free</h3><div class="price">$0</div><p class="muted">10 credits · 480p · demo likeness · 4 invites · merch perk 0%</p><button class="secondary" onclick="toast('Free tier active')">Current tier</button></article>
-<article class="card plan"><h3>Content Creator</h3><div class="price">$19.99<span style="font-size:16px">/mo</span></div><p class="muted">200 credits · 720p · 10 invites · cast payments · merch perk 10% + early drops · code CREATOR10</p><button onclick="locked('Content Creator')">Upgrade</button></article>
+<article class="card plan"><h3>Creator</h3><div class="price">$19.99<span style="font-size:16px">/mo</span></div><p class="muted">200 credits · 720p · 10 invites · cast payments · merch perk 10% + early drops · code CREATOR10</p><button onclick="locked('Creator')">Upgrade</button></article>
 <article class="card plan celebplan"><h3>👑 Celebrity</h3><div class="price">$99.99<span style="font-size:16px">/mo</span></div><p class="muted">1,500 credits · 1080p · premium likeness · gold shimmer ring · priority queue · 25 invites · merch perk 15% + earliest drops · code CELEB15</p><button onclick="locked('Celebrity Avatar Studio')">Unlock Celebrity Avatar Studio</button></article></div>
-<div class="card" style="margin-top:18px"><h3>Invite-only</h3><p class="muted">Free members get 4 invites · Content Creator 10 · Celebrity 25. No invite code? Join the waitlist below and we will reach out as spots open.</p>
+<article class="card locked-card" aria-label="Locked: Celebrity Avatar Studio" style="margin-top:18px;position:relative;overflow:hidden"><h3>🔒 Celebrity Avatar Studio</h3><p class="muted">Locked — unlocks with the Celebrity tier. Nothing is charged today; checkout opens with live billing.</p><button onclick="locked('Celebrity Avatar Studio')">Unlock</button></article><div class="card" style="margin-top:18px"><h3>Invite-only</h3><p class="muted">Free members get 4 invites · Content Creator 10 · Celebrity 25. No invite code? Join the waitlist below and we will reach out as spots open.</p>
 <p class="muted">Merch perks: Free 0% · Content Creator 10% · Celebrity 15% with early drops. Codes: FOUNDING10 · CREATOR10 · CELEB15 (eligibility confirmed at checkout in the official store).</p>
 <p><a class="shopbtn" href="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/?utm_source=bigstarz&utm_medium=profile&utm_campaign=merch_drop&ref=profile_perks&invite=FOUNDING10" target="_blank" rel="noopener">Shop Big Starz Apparel →</a></p>
-<p class="muted">Demo Concept: <a href="https://muse.ai/s/big-starz-media-xpl77t16k13xd/VfTze4_vOr82dn8m5VVtMbXVjlrs_a5m1AtfUzbapnA" target="_blank" rel="noopener" style="color:#00E5FF;font-weight:900">Open the Muse Space demo →</a></p></div>
+</div>
 <div class="card" style="margin-top:18px"><h3>Join the waitlist</h3><form id="waitlistForm"><label>Email</label><input required type="email" name="email" placeholder="you@example.com">
 <label>I am a</label><select name="role"><option>Fan</option><option>Artist</option><option>Creator / licensed likeness</option><option>Producer</option></select><button>Join Big Starz</button></form><p class="muted" id="waitlistCount"></p></div>
 </section>
 <footer>Big Starz Media · bigstarzmedia@outlook.com · AI content is labeled.</footer>
 </main>
-<div class="sheetwrap" id="studio"><div class="sheet" role="dialog" aria-label="Character Studio">
+<div class="sheetwrap" id="studio"><div class="sheet" role="dialog" aria-modal="true" aria-label="Character Studio">
 <button class="secondary" style="float:right" onclick="closeStudio()">✕</button><h2>Character Studio</h2>
 <div class="step on" id="st1"><p class="muted">Create your character from your own face and voice. You control who can use it, and you can revoke it anytime.</p>
 <label class="card" style="display:block"><input type="checkbox" id="consent" style="width:auto"> I consent to creating a character from my face and voice.</label>
@@ -212,7 +212,7 @@ function updateWaitlist(){let n=JSON.parse(localStorage.getItem('bs_waitlist')||
 @media(max-width:640px){.sora-grid{grid-template-columns:repeat(2,1fr)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
-<section id="big-starz-shop" class="sora-shop"><h2>🛍 Big Starz Apparel</h2><p>Official Big Starz Apparel store is live. <a href="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/" target="_blank" rel="noopener" style="color:#FFD166;font-weight:900">Shop Big Starz Apparel →</a> Designs: logo, Everybody Can Be A Star, Consent-First Creator, Cypher, Starz Gems, Casting Call.</p><p>Merch perks: Free 0% · Content Creator 10% · Celebrity 15% + early drops. Codes: FOUNDING10 · CREATOR10 · CELEB15 (eligibility confirmed at checkout).</p><p><span class="cameo-chip">✦ Cameo-ready creators</span> <span class="cameo-chip">↻ Remix chains</span> <span class="cameo-chip">🎬 Prompt + storyboard</span></p><div class="sora-grid" aria-label="Profile and apparel grid"><a href="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/?utm_source=bigstarz&utm_medium=shop&utm_campaign=merch_drop&ref=shop_grid&invite=FOUNDING10" target="_blank" rel="noopener"><div>Logo Tee<br><small>Demo Concept</small></div></a><a href="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/?utm_source=bigstarz&utm_medium=shop&utm_campaign=merch_drop&ref=shop_grid&invite=FOUNDING10" target="_blank" rel="noopener"><div>Everybody Can Be A Star<br><small>Demo Concept</small></div></a><a href="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/?utm_source=bigstarz&utm_medium=shop&utm_campaign=merch_drop&ref=shop_grid&invite=FOUNDING10" target="_blank" rel="noopener"><div>My Likeness. My Rules.<br><small>Demo Concept</small></div></a><a href="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/?utm_source=bigstarz&utm_medium=shop&utm_campaign=merch_drop&ref=shop_grid&invite=FOUNDING10" target="_blank" rel="noopener"><div>Big Starz Cypher<br><small>Demo Concept</small></div></a><a href="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/?utm_source=bigstarz&utm_medium=shop&utm_campaign=merch_drop&ref=shop_grid&invite=FOUNDING10" target="_blank" rel="noopener"><div>Starz Gems<br><small>Demo Concept</small></div></a><a href="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/?utm_source=bigstarz&utm_medium=shop&utm_campaign=merch_drop&ref=shop_grid&invite=FOUNDING10" target="_blank" rel="noopener"><div>Casting Call<br><small>Demo Concept</small></div></a></div><p><a href="./" style="color:#00E5FF;font-weight:900">Open App →</a> · <a href="../" style="color:#FFD166;font-weight:900">Company →</a> · <a href="../#/investors" style="color:#FF2E93;font-weight:900">Investors →</a> · <a href="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/" target="_blank" rel="noopener" style="color:#FFD166;font-weight:900">🛍 Shop Apparel →</a></p></section>
+<section id="big-starz-shop" class="sora-shop"><h2>🛍 Big Starz Apparel</h2><p>Official Big Starz Apparel store is live. <a href="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/" target="_blank" rel="noopener" style="color:#FFD166;font-weight:900">Shop Big Starz Apparel →</a> Designs: logo, Everybody Can Be A Star, Consent-First Creator, Cypher, Starz Gems, Casting Call.</p><p>Merch perks: Free 0% · Content Creator 10% · Celebrity 15% + early drops. Codes: FOUNDING10 · CREATOR10 · CELEB15 (eligibility confirmed at checkout).</p><p><span class="cameo-chip">✦ Cameo-ready creators</span> <span class="cameo-chip">↻ Remix chains</span> <span class="cameo-chip">🎬 Prompt + storyboard</span></p><div class="sora-grid" aria-label="Profile and apparel grid"><a href="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/?utm_source=bigstarz&utm_medium=shop&utm_campaign=merch_drop&ref=shop_grid&invite=FOUNDING10" target="_blank" rel="noopener"><div>Logo Tee<br><small>Demo Concept</small></div></a><a href="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/?utm_source=bigstarz&utm_medium=shop&utm_campaign=merch_drop&ref=shop_grid&invite=FOUNDING10" target="_blank" rel="noopener"><div>Everybody Can Be A Star<br><small>Demo Concept</small></div></a><a href="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/?utm_source=bigstarz&utm_medium=shop&utm_campaign=merch_drop&ref=shop_grid&invite=FOUNDING10" target="_blank" rel="noopener"><div>My Likeness. My Rules.<br><small>Demo Concept</small></div></a><a href="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/?utm_source=bigstarz&utm_medium=shop&utm_campaign=merch_drop&ref=shop_grid&invite=FOUNDING10" target="_blank" rel="noopener"><div>Big Starz Cypher<br><small>Demo Concept</small></div></a><a href="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/?utm_source=bigstarz&utm_medium=shop&utm_campaign=merch_drop&ref=shop_grid&invite=FOUNDING10" target="_blank" rel="noopener"><div>Starz Gems<br><small>Demo Concept</small></div></a><a href="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/?utm_source=bigstarz&utm_medium=shop&utm_campaign=merch_drop&ref=shop_grid&invite=FOUNDING10" target="_blank" rel="noopener"><div>Casting Call<br><small>Demo Concept</small></div></a></div><p><a href="./" style="color:#00E5FF;font-weight:900">Open App →</a> · <a href="../" style="color:#FFD166;font-weight:900">Company →</a> · <a href="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/" target="_blank" rel="noopener" style="color:#FFD166;font-weight:900">🛍 Shop Apparel →</a></p></section>
 <script>document.querySelectorAll('textarea#prompt').forEach(e=>{e.placeholder='Describe your video with @Character — storyboard: scene 1 / scene 2 / hook'});</script>
 <!-- BIGSTARZ_ARTWORK_FILL_V2 -->
 <style>
@@ -226,7 +226,7 @@ function updateWaitlist(){let n=JSON.parse(localStorage.getItem('bs_waitlist')||
 </style>
 <script>
 (function(){
-const ART=["/art/0.webp", "/art/1.webp", "/art/2.webp", "/art/3.webp", "/art/4.webp", "/art/5.webp", "/art/6.webp", "/art/7.webp", "/art/8.webp"],T=["No Cap \u2014 We Glow Different", "Keep It 100 \u2014 Always Real", "Silent But Deadly", "Chucky \u2014 Play Nice Or Pay Prices", "On God Mode \u2014 We Don't Miss", "Big Flex Only \u2014 Starz Certified", "Killin' The Game", "Crazy Cute Energy", "Talk Less \u2014 Slash More"],U=["nocapstarz", "keepit100", "silentstarz", "chuckystarz", "godmode", "bigflex", "killinthegame", "crazycute", "talkless"],SHOP="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/?utm_source=bigstarz&utm_medium=artwork&utm_campaign=merch_drop&invite=FOUNDING10";
+const ART=["https://big-starz-media.michellemcbean.workers.dev/art/0.webp", "https://big-starz-media.michellemcbean.workers.dev/art/1.webp", "https://big-starz-media.michellemcbean.workers.dev/art/2.webp", "https://big-starz-media.michellemcbean.workers.dev/art/3.webp", "https://big-starz-media.michellemcbean.workers.dev/art/4.webp", "https://big-starz-media.michellemcbean.workers.dev/art/5.webp", "https://big-starz-media.michellemcbean.workers.dev/art/6.webp", "https://big-starz-media.michellemcbean.workers.dev/art/7.webp", "https://big-starz-media.michellemcbean.workers.dev/art/8.webp"],T=["No Cap \u2014 We Glow Different", "Keep It 100 \u2014 Always Real", "Silent But Deadly", "Chucky \u2014 Play Nice Or Pay Prices", "On God Mode \u2014 We Don't Miss", "Big Flex Only \u2014 Starz Certified", "Killin' The Game", "Crazy Cute Energy", "Talk Less \u2014 Slash More"],U=["nocapstarz", "keepit100", "silentstarz", "chuckystarz", "godmode", "bigflex", "killinthegame", "crazycute", "talkless"],SHOP="https://big-starz-apparel-shop-all-stores-fnxd.pages.grok.bot/?utm_source=bigstarz&utm_medium=artwork&utm_campaign=merch_drop&invite=FOUNDING10";
 document.querySelectorAll('.sora-grid').forEach(g=>{g.innerHTML=ART.map((a,i)=>`<a href="${SHOP}&ref=art${i}" target="_blank" rel="noopener"><figure><img src="${a}" alt="${T[i]}"><figcaption>${T[i]}<br><small>Shop Apparel →</small></figcaption></figure></a>`).join('')});
 document.querySelectorAll('.poster-card').forEach((c,i)=>{c.insertAdjacentHTML('afterbegin',`<img src="${ART[i%9]}" alt="${T[i%9]}">`)});
 document.querySelectorAll('.merchposter').forEach(c=>{c.style.backgroundImage=`linear-gradient(#0009,#0009),url(${ART[5]})`});
@@ -234,4 +234,160 @@ const feed=document.getElementById('feed');
 if(feed&&!feed.dataset.artfill){feed.dataset.artfill=1;feed.insertAdjacentHTML('afterbegin',ART.map((a,i)=>`<article class="snap"><img class="artfill" src="${a}" alt="${T[i]}"><div class="vig"></div><span class="demo">Demo Concept · AI-generated</span><div class="rail"><span class="av ${i%3==0?'celeb':'creator'}">${T[i][0]}</span><button onclick="like(this)">♥</button><button onclick="toast('Comments opening soon')">💬</button><button onclick="collab('${U[i]}')">↻</button><button onclick="tipGems(this)">◆</button><button onclick="shareVideo('${U[i]}')">➤</button></div><div class="info"><div class="user">@${U[i]} <span class="tier ${i%3==0?'celeb':'creator'}">${i%3==0?'Celebrity':'Creator'}</span></div><span class="charchip"><span class="av sm">★</span>@${U[i]} · Cameo consent verified</span><p class="cap">${T[i]} — Big Starz artwork drop. <a href="${SHOP}&ref=${U[i]}" target="_blank" rel="noopener" style="color:#FFD166;font-weight:900">Shop Merch →</a></p><span class="remixchip show">Remix of @${U[i]}</span></div></article>`).join(''));}
 })();
 </script>
-<!-- BIGSTARZ_PITCH_DECK_EMBED_V1 --><section id="investors" aria-label="Investors" style="display:none;padding:24px 16px 140px;max-width:1100px;margin:auto"><h1>Investor Relations</h1><!-- BIGSTARZ_PITCH_DECK_EMBED_V1 --><div class="pitch-deck-embed" style="margin:24px 0"><h2>Big Starz Investor Pitch Deck</h2><p>Starz x Big Starz Casting App — Executive Deep Dive</p><div style="position:relative;width:100%;aspect-ratio:16/9;max-width:1100px;margin:auto;background:#0A0A0F;border:2px solid #FF2E93;border-radius:16px;overflow:hidden"><iframe src="https://www.beautiful.ai/player/-OseLCWCEY88IvX68ehN/starz-x-big-starz-casting-app-executive-deep-dive?showControls=true" title="Big Starz Casting App Executive Deep Dive pitch deck" loading="lazy" allowfullscreen allow="fullscreen" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div><p><a href="https://www.beautiful.ai/player/-OseLCWCEY88IvX68ehN/starz-x-big-starz-casting-app-executive-deep-dive?showControls=true&amp;google_auth_success=true" target="_blank" rel="noopener" style="color:#FFD166;font-weight:900">Open the pitch deck in a new tab →</a></p></div><p>For informational purposes only. This is not an offer to sell securities or a solicitation of an offer to buy securities.</p></section><script>(function(){function show(){var on=/investors/.test(location.hash);var s=document.getElementById('investors');if(s)s.style.display=on?'block':'none';}addEventListener('hashchange',show);show();})();</script></body></html>
+<!-- BIGSTARZ_REAL_CLIP_V1 : real camera/upload demo, no fake AI output -->
+<style>
+.bsclip{margin-top:16px;border:1px solid #00E5FF;border-radius:18px;padding:16px;background:linear-gradient(160deg,#160a2e,#0a0a18)}
+.bsclip video{width:100%;max-height:420px;aspect-ratio:9/16;object-fit:cover;background:#000;border-radius:14px}
+.bsclip .row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.bsclip .rec{color:#FF2E93;font-weight:900}
+.bsclip input[type=file]{width:100%}
+</style>
+<script>
+(function(){
+"use strict";
+var stream=null,rec=null,chunks=[],clipUrl=null,clipMeta=null,timer=null,started=0;
+function el(id){return document.getElementById(id)}
+function say(m){var n=el("bsClipStatus");if(n)n.textContent=m;if(window.toast)toast(m)}
+function setClip(blob,name,source){
+  if(clipUrl)URL.revokeObjectURL(clipUrl);
+  clipUrl=URL.createObjectURL(blob);
+  clipMeta={name:name||"big-starz-clip.webm",type:blob.type||"video/webm",size:blob.size,source:source,duration_sec:null};
+  ["bsClipPreview","bsCreatePreview"].forEach(function(id){var v=el(id);if(v){v.src=clipUrl;v.controls=true}});
+  var d=el("bsClipDownload");if(d){d.href=clipUrl;d.download=clipMeta.name;d.style.display="inline-block"}
+  var v=el("bsClipPreview");
+  if(v)v.onloadedmetadata=function(){if(isFinite(v.duration))clipMeta.duration_sec=Math.round(v.duration*10)/10;say("Your real clip is ready to play back ("+(clipMeta.duration_sec||"?")+"s). Not AI-generated. Nothing uploaded.")};
+  window.BS_CLIP=clipMeta;
+  say("Your real clip is ready. Preview it, download it, or add it to a pay-first order. Nothing was uploaded or AI-generated.");
+}
+function stopTracks(){if(stream){stream.getTracks().forEach(function(t){t.stop()});stream=null}}
+window.bsStartCamera=async function(){
+  var c=el("consent");if(c&&!c.checked){say("Please check consent in step 1 first.");if(window.nextStep)nextStep(1);return}
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){say("Camera needs HTTPS and a supported browser. Use Upload my clip instead.");return}
+  try{stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:"user"},audio:true})}
+  catch(e){try{stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:"user"},audio:false})}catch(e2){say("Camera permission was not granted. Use Upload my clip instead.");return}}
+  var v=el("bsClipPreview");v.srcObject=stream;v.muted=true;v.controls=false;await v.play().catch(function(){});
+  say("Camera on. Read the phrase, turn your head, then tap Record (max 30 seconds).");
+};
+window.bsRecord=function(){
+  if(!stream){say("Start the camera first, or upload your own clip.");return}
+  if(typeof MediaRecorder==="undefined"){say("Recording is not supported in this browser. Upload your own clip instead.");return}
+  var mime=["video/webm;codecs=vp9,opus","video/webm","video/mp4"].filter(function(m){try{return MediaRecorder.isTypeSupported(m)}catch(e){return false}})[0];
+  chunks=[];rec=new MediaRecorder(stream,mime?{mimeType:mime}:undefined);
+  rec.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data)};
+  rec.onstop=function(){clearInterval(timer);var blob=new Blob(chunks,{type:(rec&&rec.mimeType)||"video/webm"});stopTracks();var v=el("bsClipPreview");v.srcObject=null;v.muted=false;setClip(blob,"big-starz-cameo."+(blob.type.indexOf("mp4")>-1?"mp4":"webm"),"camera")};
+  rec.start(250);started=Date.now();
+  timer=setInterval(function(){var s=Math.floor((Date.now()-started)/1000);say("● Recording "+s+"s / 30s — tap Stop when done.");if(s>=30)bsStopRecord()},500);
+  say("● Recording… read the phrase and turn your head.");
+};
+window.bsStopRecord=function(){if(rec&&rec.state!=="inactive")rec.stop();else{say("Nothing is recording.")}};
+window.bsUploadClip=function(input){
+  var f=input.files&&input.files[0];if(!f)return;
+  if(f.type.indexOf("video/")!==0){say("Please choose a video file.");return}
+  if(f.size>100*1024*1024){say("That clip is too large. Please choose a shorter clip.");return}
+  stopTracks();var v=el("bsClipPreview");if(v){v.srcObject=null;v.muted=false}
+  setClip(f,f.name,"upload");
+};
+window.bsDeleteClip=function(){stopTracks();if(clipUrl)URL.revokeObjectURL(clipUrl);clipUrl=null;clipMeta=null;window.BS_CLIP=null;["bsClipPreview","bsCreatePreview"].forEach(function(id){var v=el(id);if(v){v.removeAttribute("src");v.srcObject=null;v.load()}});var d=el("bsClipDownload");if(d)d.style.display="none";say("Clip deleted from this page. It was never uploaded.")};
+window.bsUseClip=function(){if(window.closeStudio)closeStudio();if(window.showTab)showTab("create");say(clipMeta?"Your clip is attached below. Finish the storyboard, then choose a pay-first package.":"Record or upload a clip in Character Studio first.")};
+window.bsSaveStoryboard=function(){
+  var shots=[1,2,3].map(function(i){return (el("bsShot"+i)||{}).value||""});
+  localStorage.setItem("bs_storyboard",JSON.stringify({shots:shots,saved_at:new Date().toISOString()}));
+  say("Storyboard saved on this device.");return shots;
+};
+window.bsPayFirst=function(amount){
+  var shots=bsSaveStoryboard(),prompt=(el("prompt")||{}).value||"";
+  if(!shots[0].trim()&&!prompt.trim()){say("Add Shot 1 or a prompt first — that is what a provider would render.");return}
+  var rights=el("bsRights");if(rights&&!rights.checked){say("Please confirm this is your clip / licensed cast and cleared music.");return}
+  var dur=Number((el("duration")||{}).value||5);
+  var order={amount_usd:amount,prompt:prompt,storyboard:shots,style:(el("style")||{}).value||"",duration_sec:dur,
+    provider_estimate_usd:Math.round(dur*0.08*100)/100,clip:clipMeta,
+    status:"awaiting_payment_do_not_render",ai_render_started:false};
+  if(window.persist)persist("bs_orders","orders",order);
+  else{var a=JSON.parse(localStorage.getItem("bs_orders")||"[]");a.push(order);localStorage.setItem("bs_orders",JSON.stringify(a))}
+  var g=el("genStatus");if(g)g.textContent="Pay-first order saved ($"+amount+"): awaiting payment — do not render. AI rendering starts only after payment clears, rights check passes, and a real provider returns a real file.";
+  say("Order saved: awaiting payment — do not render. No charge and no AI generation yet.");
+};
+function build(){
+  var st2=el("st2");
+  if(st2&&!el("bsClipBox")){
+    var box=document.createElement("div");box.className="bsclip";box.id="bsClipBox";
+    box.innerHTML='<h3>🎥 Record your real cameo clip — free</h3>'+
+    '<p class="muted">This is <b>your real camera video</b>, not AI-generated and not a fake render. It stays on this device until you choose to send it with a paid order.</p>'+
+    '<video id="bsClipPreview" playsinline aria-label="Your cameo clip preview"></video>'+
+    '<div class="row"><button type="button" onclick="bsStartCamera()">Start camera</button>'+
+    '<button type="button" class="rec" onclick="bsRecord()">● Record</button>'+
+    '<button type="button" class="secondary" onclick="bsStopRecord()">Stop</button>'+
+    '<button type="button" class="secondary" onclick="bsDeleteClip()">Delete clip</button></div>'+
+    '<label>Or upload your own clip (short video)</label>'+
+    '<input type="file" accept="video/*" onchange="bsUploadClip(this)" aria-label="Upload your own video clip">'+
+    '<p class="muted" id="bsClipStatus" role="status">No clip yet. Start the camera or upload your own.</p>'+
+    '<div class="row"><a id="bsClipDownload" class="btn secondary" style="display:none" href="#">Download my clip</a>'+
+    '<button type="button" onclick="bsUseClip()">Use clip + storyboard →</button></div>';
+    st2.appendChild(box);
+  }
+  var create=el("create");
+  if(create&&!el("bsStoryboard")){
+    var card=document.createElement("article");card.className="card bsclip";card.id="bsStoryboard";
+    card.innerHTML='<h3>🎬 Storyboard + your real clip</h3>'+
+    '<p class="muted">Free demo path: record/upload your own clip in Character Studio, play it back here, plan 3 shots. <b>Pay first, render second:</b> AI generation is never faked and never starts before payment clears.</p>'+
+    '<video id="bsCreatePreview" playsinline controls aria-label="Your clip playback"></video>'+
+    '<label>Shot 1 — hook / opening</label><input id="bsShot1" placeholder="e.g. Neon rooftop, gold rain, I step into frame">'+
+    '<label>Shot 2 — performance</label><input id="bsShot2" placeholder="e.g. Close-up verse, licensed @Character beside me">'+
+    '<label>Shot 3 — ending / call to action</label><input id="bsShot3" placeholder="e.g. Logo sting, follow + remix this">'+
+    '<label class="card" style="display:block"><input type="checkbox" id="bsRights" style="width:auto"> This is my clip / licensed cast, and the music is cleared.</label>'+
+    '<div class="row"><button type="button" class="secondary" onclick="bsSaveStoryboard()">Save storyboard</button>'+
+    '<button type="button" class="secondary" onclick="openStudio()">Record / upload clip</button></div>'+
+    '<p class="muted">Choose a package to save a pay-first order (awaiting payment — do not render):</p>'+
+    '<div class="row"><button type="button" onclick="bsPayFirst(19)">$19 Starter</button>'+
+    '<button type="button" onclick="bsPayFirst(49)">$49 Music Video Clip</button>'+
+    '<button type="button" onclick="bsPayFirst(99)">$99 Artist Pack</button></div>';
+    create.appendChild(card);
+    try{var saved=JSON.parse(localStorage.getItem("bs_storyboard")||"null");if(saved&&saved.shots)saved.shots.forEach(function(v,i){var n=el("bsShot"+(i+1));if(n)n.value=v||""})}catch(e){}
+  }
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",build);else build();
+})();
+</script>
+
+<!-- BIGSTARZ_SORA_AUDIT_FIX_V1 : fix undefined feed actions, post real clip to feed, casting validation. Local only, no fake AI. -->
+<script>
+(function(){"use strict";
+function el(id){return document.getElementById(id)}
+window.like=function(b){b.classList.toggle("on");b.setAttribute("aria-pressed",b.classList.contains("on"));if(window.toast)toast(b.classList.contains("on")?"Liked":"Unliked")};
+window.tipGems=function(){try{if(typeof gems!=="undefined"&&gems<100)return toast("Not enough Gift Gems");if(typeof tickTo==="function")tickTo(gems-100);toast("Quartz tip sent: 100 Gems")}catch(e){toast("Gift Gems unavailable on this device")}};
+window.bsPostToFeed=function(){
+  var v=el("bsCreatePreview")||el("bsClipPreview"),src=v&&(v.currentSrc||v.src);
+  if(!src||!window.BS_CLIP){if(window.toast)toast("Record or upload your real clip first — nothing to post yet.");if(window.openStudio)openStudio();return}
+  var cap=((el("bsShot1")||{}).value||(el("prompt")||{}).value||"My Big Starz clip").slice(0,140);
+  var a=document.createElement("article");a.className="snap";a.dataset.mine="1";
+  var vid=document.createElement("video");vid.src=src;vid.controls=true;vid.loop=true;vid.playsInline=true;
+  vid.style.cssText="width:100%;height:100%;object-fit:cover;background:#000";
+  vid.setAttribute("aria-label","Your real clip playback");
+  a.appendChild(vid);
+  var badge=document.createElement("span");badge.className="demo";badge.textContent="Your real clip · Not AI-generated · This device only";a.appendChild(badge);
+  var info=document.createElement("div");info.className="info";
+  info.innerHTML='<div class="user">@you <span class="tier creator">Creator</span></div>';
+  var c=document.createElement("p");c.className="cap";c.textContent=cap;info.appendChild(c);a.appendChild(info);
+  var rail=document.createElement("div");rail.className="rail";
+  rail.innerHTML='<button class="act like" aria-label="Like" onclick="like(this)">♥</button><button class="act remix" aria-label="Remix" onclick="usePrompt()">⇄</button><button class="act gemact" aria-label="Send Gems" onclick="tipGems(this)">◆</button><button class="act" aria-label="Share" onclick="shareIt()">↗</button>';
+  a.appendChild(rail);
+  var feed=el("feed");feed.insertBefore(a,feed.firstChild);
+  try{var posts=JSON.parse(localStorage.getItem("bs_my_posts")||"[]");posts.push({caption:cap,clip:window.BS_CLIP,posted_at:new Date().toISOString(),label:"real_clip_not_ai",storage:"session_only_blob_not_persisted"});localStorage.setItem("bs_my_posts",JSON.stringify(posts))}catch(e){}
+  if(window.showTab)showTab("home",document.querySelector("nav button"));
+  feed.scrollTo({top:0});
+  if(window.toast)toast("Posted to your feed on this device. Real clip — not AI-generated, not uploaded.");
+};
+// Casting: require a stage name before saving a licensed profile
+if(typeof window.saveCreator==="function"&&!window.__bsCastingGuard){
+  var orig=window.saveCreator;window.__bsCastingGuard=1;
+  window.saveCreator=function(){var n=el("creatorName");if(n&&!n.value.trim()){n.focus();return toast("Add your stage name to save your licensed casting profile")}return orig()};
+}
+function addPostBtn(){
+  var card=el("bsStoryboard");
+  if(card&&!el("bsPostBtn")){var b=document.createElement("button");b.id="bsPostBtn";b.type="button";b.textContent="▶ Post my real clip to feed";b.onclick=window.bsPostToFeed;card.appendChild(b);
+    var note=document.createElement("p");note.className="muted";note.textContent="Posting is local demo only: your clip plays in the feed this session and is never uploaded or presented as AI-generated.";card.appendChild(note)}
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",function(){setTimeout(addPostBtn,0)});else setTimeout(addPostBtn,0);
+})();
+</script>
+</body></html>
